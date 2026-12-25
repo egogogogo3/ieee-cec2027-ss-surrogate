@@ -772,8 +772,127 @@
       color: #F3DFB6;
     }
 
+    /* Conference Info Strip (Hero) */
+    .hero-info-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 32px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .hero-info-item {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .hero-info-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: rgba(243, 223, 182, 0.88);
+    }
+
+    .hero-info-value {
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: #FFFFFF;
+      line-height: 1.35;
+    }
+
+    .hero-info-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: #FFFFFF;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: rgba(243, 223, 182, 0.7);
+      text-underline-offset: 3px;
+    }
+
+    .hero-info-link:hover {
+      color: #F3DFB6;
+      text-decoration-color: #F3DFB6;
+    }
+
+    /* Full-Width Deadline Banner */
+    .deadline-banner {
+      background: #093556;
+      color: #FFFFFF;
+      padding: 20px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .deadline-banner-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .deadline-banner-main {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .deadline-banner-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(243, 223, 182, 0.92);
+    }
+
+    .deadline-banner-date {
+      font-family: var(--serif);
+      font-size: clamp(1.32rem, 2.2vw, 1.65rem);
+      font-weight: 700;
+      line-height: 1.22;
+      color: #FFFFFF;
+    }
+
+    .deadline-banner-note {
+      font-size: 0.85rem;
+      color: rgba(241, 245, 249, 0.86);
+      margin: 2px 0 0;
+    }
+
+    .deadline-banner-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #FFFFFF;
+      text-decoration: underline;
+      text-decoration-color: rgba(243, 223, 182, 0.85);
+      text-underline-offset: 4px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .deadline-banner-link:hover {
+      color: #F3DFB6;
+      text-decoration-color: #F3DFB6;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
     /* Responsive */
     @media (max-width: 980px) {
+      .hero-info-strip,
       .directions-grid,
       .contact-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -831,6 +950,7 @@
         padding: 10px 12px;
       }
 
+      .hero-info-strip,
       .directions-grid,
       .contact-grid {
         grid-template-columns: 1fr;
@@ -853,7 +973,7 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a href="#top" class="brand" aria-label="IEEE CEC 2027 Special Session Home">
-        <span class="brand-mark" aria-hidden="true">SS</span>
+        <span class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="9.5" cy="12" r="5.5" stroke="#DFB766" stroke-width="1.8"/><circle cx="14.5" cy="12" r="5.5" stroke="#FFFFFF" stroke-width="1.8"/><circle cx="12" cy="12" r="1.5" fill="#DFB766"/></svg></span>
         <span class="brand-text">
           <span class="brand-title">IEEE CEC 2027</span>
           <span class="brand-sub">Large &amp; Small Surrogates</span>
@@ -895,18 +1015,55 @@
           Bridging traditional lightweight surrogate models with large language models and foundation models to advance efficient, reliable, and generalizable evolutionary optimization across scientific, engineering, and industrial domains.
         </p>
         <div class="hero-actions">
-          <a href="#topics" class="btn btn-primary">
-            Explore Topics
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
+          <a href="https://edas.info/N35695" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            Submit via EDAS
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
             </svg>
           </a>
-          <a href="#contact" class="btn btn-secondary">Contact Organizers</a>
+          <a href="#topics" class="btn btn-secondary">Explore Topics</a>
+        </div>
+        <div class="hero-info-strip">
+          <div class="hero-info-item">
+            <span class="hero-info-label">Conference</span>
+            <span class="hero-info-value">IEEE CEC 2027</span>
+          </div>
+          <div class="hero-info-item">
+            <span class="hero-info-label">Date</span>
+            <span class="hero-info-value">25&ndash;28 July 2027</span>
+          </div>
+          <div class="hero-info-item">
+            <span class="hero-info-label">Location</span>
+            <span class="hero-info-value">Edinburgh, Scotland, UK</span>
+          </div>
+          <div class="hero-info-item">
+            <span class="hero-info-label">Official Link</span>
+            <a class="hero-info-link" href="https://ieeecec.org/2027" target="_blank" rel="noopener noreferrer">
+              Conference website
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
         </div>
       </div>
     </div>
   </section>
+  <!-- Full Paper Deadline Banner -->
+  <div class="deadline-banner">
+    <div class="container deadline-banner-inner">
+      <div class="deadline-banner-main">
+        <span class="deadline-banner-label">Full Paper Deadline</span>
+        <div class="deadline-banner-date">28 February 2027</div>
+        <p class="deadline-banner-note">No extension will be given.</p>
+      </div>
+      <a class="deadline-banner-link" href="https://edas.info/N35695" target="_blank" rel="noopener noreferrer">How to submit &rarr;</a>
+    </div>
+  </div>
   <div class="hero-rule" aria-hidden="true"></div>
 
   <!-- Overview / Abstract -->
@@ -1040,6 +1197,7 @@
       </div>
     </div>
   </section>
+
 
   <!-- Organizers -->
   <section id="organizers" class="section">
@@ -1280,10 +1438,16 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p class="footer-title">IEEE CEC 2027 Special Session &mdash; Large and Small Surrogate Models for Evolutionary Optimization and Beyond</p>
-      <a href="#top" class="footer-top">
-        Back to top
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
-      </a>
+      <div class="footer-links">
+        <a href="https://ieeecec.org/2027" class="footer-top" target="_blank" rel="noopener noreferrer">
+          Conference website (ieeecec.org/2027)
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+        <a href="#top" class="footer-top">
+          Back to top
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+        </a>
+      </div>
     </div>
   </footer>
 
